@@ -1,0 +1,48 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 18px;
+}
+
+.wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.password {
+  padding: 8px 25px 8px 10px;
+  border-radius: 15px;
+  border: 1px solid black;
+}
+
+.btn-eye {
+  position: absolute;
+  top: 50%;
+  right: 8px;
+  display: flex;
+  align-items: center;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transform: translateY(-50%);
+}
+
+.btn-eye img {
+  width: 20px;
+  height: 20px;
+  display: block;
+}
